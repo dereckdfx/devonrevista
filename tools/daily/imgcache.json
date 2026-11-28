@@ -580,11 +580,6 @@
    "portrait": false
   },
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Lipstick_index.jpg/1920px-Lipstick_index.jpg",
-   "credit": "Laliv g / Wikimedia Commons (CC BY-SA 4.0)",
-   "portrait": false
-  },
-  {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Dark_Makeup_Look_%28Unsplash%29.jpg/1920px-Dark_Makeup_Look_%28Unsplash%29.jpg",
    "credit": "Allef Vinicius seteales / Wikimedia Commons (CC0)",
    "portrait": true
@@ -607,6 +602,12 @@
   },
   {
    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Folio_Makeup_by_Razel_Pong_01.jpg",
+   "credit": "Jeffrey Avellanosa / Wikimedia Commons (CC BY-SA 2.0)",
+   "portrait": true,
+   "match": 1
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Folio_Makeup_by_Razel_Pong_02.jpg",
    "credit": "Jeffrey Avellanosa / Wikimedia Commons (CC BY-SA 2.0)",
    "portrait": true,
    "match": 1
@@ -1250,11 +1251,6 @@
  ],
  "award ceremony stage": [
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/View_of_Stage_2012_Baldrige_Award_Ceremony_%288717793078%29.jpg/1920px-View_of_Stage_2012_Baldrige_Award_Ceremony_%288717793078%29.jpg",
-   "credit": "National Institute of Standards and / Wikimedia Commons (Public domain)",
-   "portrait": false
-  },
-  {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/On_stage_at_the_Hugo_Award_Ceremony_at_Worldcon_in_Helsinki.jpg/1920px-On_stage_at_the_Hugo_Award_Ceremony_at_Worldcon_in_Helsinki.jpg",
    "credit": "Henry Söderlund / Wikimedia Commons (CC BY 4.0)",
    "portrait": false
@@ -1291,6 +1287,12 @@
   },
   {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Ravindra_Bharathi_Main_Stage_at_Telangana_State_Formation_Day_Awards_Ceremony_%282018%29.jpg/1920px-Ravindra_Bharathi_Main_Stage_at_Telangana_State_Formation_Day_Awards_Ceremony_%282018%29.jpg",
+   "credit": "Department of Language and Culture, Government of Telangana / Wikimedia Commons (CC BY-SA 4.0)",
+   "portrait": false,
+   "match": 3
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ravindra_Bharathi_Main_Stage_at_Telangana_State_Formation_Day_Awards_Ceremony_%282018%29_01.jpg/1920px-Ravindra_Bharathi_Main_Stage_at_Telangana_State_Formation_Day_Awards_Ceremony_%282018%29_01.jpg",
    "credit": "Department of Language and Culture, Government of Telangana / Wikimedia Commons (CC BY-SA 4.0)",
    "portrait": false,
    "match": 3
