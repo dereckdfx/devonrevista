@@ -23,6 +23,9 @@ OFF_REGISTER = re.compile(
     r"|letter[._ ]signed|imagined[._ ]by|^thumbnail"
     r"|aloe[._ ]vera|\bdiaper|\bsupply[._ ]food\b"
     r"|mcdonald|burger[._ ]and[._ ]fries|washing[._ ]machine|vending[._ ]machine|cat[._ ]eye"
+    r"|hugo[._ ]award[._ ]ceremony|junior[._ ]learning[._ ]village|simon[._ ]pegg"
+    r"|wikibotevgrad|telangana[._ ]state[._ ]formation|olympia[._ ]fashion[._ ]show"
+    r"|adrie[._ ]thom|transilvania[._ ]fashion[._ ]festival"
     r"|exxxotica|miss[._ ]sexy|den[._ ]brna)", re.I)
 
 
