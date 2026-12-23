@@ -6,15 +6,15 @@
    "portrait": true
   },
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Olivia_Newton-John_Fashion_Show_Austin_Texas_1988.jpg",
-   "credit": "Larry D. Moore / Wikimedia Commons (CC BY 4.0)",
-   "portrait": false,
-   "match": 2
-  },
-  {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Wikimania-2023-fashion-show-nanour-oby.jpg/1920px-Wikimania-2023-fashion-show-nanour-oby.jpg",
    "credit": "Fuzheado / Wikimedia Commons (CC BY-SA 4.0)",
    "portrait": true,
+   "match": 2
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Fashion_Show_Mall_in_Vegas.jpg/1920px-Fashion_Show_Mall_in_Vegas.jpg",
+   "credit": "David Shane / Wikimedia Commons (CC BY 2.0)",
+   "portrait": false,
    "match": 2
   }
  ],
@@ -958,12 +958,6 @@
    "portrait": false
   },
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Interior_of_a_Chinese_restaurant_in_Kolkata.jpg/1920px-Interior_of_a_Chinese_restaurant_in_Kolkata.jpg",
-   "credit": "Kritzolina / Wikimedia Commons (CC BY-SA 4.0)",
-   "portrait": false,
-   "match": 2
-  },
-  {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/St._Lawrence_restaurant_interior_dining_area_view.jpg/1920px-St._Lawrence_restaurant_interior_dining_area_view.jpg",
    "credit": "Premeditated Chaos / Wikimedia Commons (CC BY-SA 4.0)",
    "portrait": false,
@@ -986,6 +980,12 @@
    "credit": "Phillip Pessar / Wikimedia Commons (CC BY 2.0)",
    "portrait": false,
    "match": 2
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Gothic_Amethyst_Restaurant_Interior_at_Night_%28CLIP-Guided_Diffusion%29.jpg/1920px-Gothic_Amethyst_Restaurant_Interior_at_Night_%28CLIP-Guided_Diffusion%29.jpg",
+   "credit": "© VulcanSphere / CC BY 4.0 / Wikimedia Commons (CC BY 4.0)",
+   "portrait": false,
+   "match": 2
   }
  ],
  "gourmet dish plate": [
@@ -1003,6 +1003,12 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Delicious_gourmet_dish_served_at_a_restaurant_highlighting_tender_meat_undefined.jpg/1920px-Delicious_gourmet_dish_served_at_a_restaurant_highlighting_tender_meat_undefined.jpg",
    "credit": "Shixart1985 / Wikimedia Commons (CC BY 2.0)",
    "portrait": true
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Cream-Topped_Caramel_Dessert_Served_on_a_White_Plate_%E2%80%93_Restaurant_Food_Photography.jpg",
+   "credit": "Himesh23 / Wikimedia Commons (CC BY-SA 4.0)",
+   "portrait": true,
+   "match": 1
   }
  ],
  "art museum interior": [
@@ -1164,21 +1170,6 @@
    "portrait": false
   },
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Star_Trek_Beyond_Japan_Premiere_Red_Carpet-_Simon_Pegg_%2831316979804%29.jpg/1920px-Star_Trek_Beyond_Japan_Premiere_Red_Carpet-_Simon_Pegg_%2831316979804%29.jpg",
-   "credit": "Dick Thomas Johnson from Tokyo, Japan / Wikimedia Commons (CC BY 2.0)",
-   "portrait": false
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Star_Trek_Beyond_Japan_Premiere_Red_Carpet-_Simon_Pegg_%2832158023645%29.jpg/1920px-Star_Trek_Beyond_Japan_Premiere_Red_Carpet-_Simon_Pegg_%2832158023645%29.jpg",
-   "credit": "Dick Thomas Johnson from Tokyo, Japan / Wikimedia Commons (CC BY 2.0)",
-   "portrait": false
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Star_Trek_Beyond_Japan_Premiere_Red_Carpet-_Simon_Pegg_%28cropped%29.jpg/1920px-Star_Trek_Beyond_Japan_Premiere_Red_Carpet-_Simon_Pegg_%28cropped%29.jpg",
-   "credit": "Dick Thomas Johnson from Tokyo, Japan / Wikimedia Commons (CC BY 2.0)",
-   "portrait": true
-  },
-  {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Logan_Japan_Premiere_Red_Carpet-_James_Mangold_%26_Hugh_Jackman_%2824629273288%29.jpg/1920px-Logan_Japan_Premiere_Red_Carpet-_James_Mangold_%26_Hugh_Jackman_%2824629273288%29.jpg",
    "credit": "Dick Thomas Johnson from Tokyo, Japan / Wikimedia Commons (CC BY 2.0)",
    "portrait": true
@@ -1192,12 +1183,6 @@
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Logan_Japan_Premiere_Red_Carpet-_James_Mangold_%26_Hugh_Jackman_%2837614636295%29.jpg/1920px-Logan_Japan_Premiere_Red_Carpet-_James_Mangold_%26_Hugh_Jackman_%2837614636295%29.jpg",
    "credit": "Dick Thomas Johnson from Tokyo, Japan / Wikimedia Commons (CC BY 2.0)",
    "portrait": false
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Star_Trek_Beyond_Japan_Premiere_Red_Carpet-_Simon_Pegg_%2831348253813%29.jpg/1920px-Star_Trek_Beyond_Japan_Premiere_Red_Carpet-_Simon_Pegg_%2831348253813%29.jpg",
-   "credit": "Dick Thomas Johnson from Tokyo, Japan / Wikimedia Commons (CC BY 2.0)",
-   "portrait": false,
-   "match": 2
   }
  ],
  "latin grammy award": [
@@ -1209,11 +1194,6 @@
   {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Rub%C3%A9n_Dar%C3%ADo_Salas_receiving_Latin_Grammy_Award.jpg/1920px-Rub%C3%A9n_Dar%C3%ADo_Salas_receiving_Latin_Grammy_Award.jpg",
    "credit": "BeuiYazef / Wikimedia Commons (CC BY-SA 4.0)",
-   "portrait": true
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Christian_Sebastia_and_his_wife_at_the_2017_Latin_Grammy_Awards.jpg/1920px-Christian_Sebastia_and_his_wife_at_the_2017_Latin_Grammy_Awards.jpg",
-   "credit": "IntegratedGen / Wikimedia Commons (CC BY-SA 4.0)",
    "portrait": true
   },
   {
@@ -1247,53 +1227,24 @@
    "credit": "Jorge Jaramillo / Wikimedia Commons (CC BY-SA 4.0)",
    "portrait": false,
    "match": 3
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0614_-_Isadora_Figueroa.jpg/1920px-27th_Latin_GRAMMY_Awards_-_Red_Carpet_0614_-_Isadora_Figueroa.jpg",
+   "credit": "Jorge Jaramillo / Wikimedia Commons (CC BY-SA 4.0)",
+   "portrait": true,
+   "match": 3
   }
  ],
  "award ceremony stage": [
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/On_stage_at_the_Hugo_Award_Ceremony_at_Worldcon_in_Helsinki.jpg/1920px-On_stage_at_the_Hugo_Award_Ceremony_at_Worldcon_in_Helsinki.jpg",
-   "credit": "Henry Söderlund / Wikimedia Commons (CC BY 4.0)",
-   "portrait": false
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Stage_at_the_Hugo_Award_Ceremony%2C_at_Worldcon_75_in_Helsinki_2017.jpg/1920px-Stage_at_the_Hugo_Award_Ceremony%2C_at_Worldcon_75_in_Helsinki_2017.jpg",
-   "credit": "Sanna Pudas / Wikimedia Commons (CC BY 4.0)",
-   "portrait": false
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/At_the_stage_at_the_Hugo_Award_Ceremony%2C_at_Worldcon_75_in_Helsinki_2017.jpg_22.jpg/1920px-At_the_stage_at_the_Hugo_Award_Ceremony%2C_at_Worldcon_75_in_Helsinki_2017.jpg_22.jpg",
-   "credit": "Sanna Pudas / Wikimedia Commons (CC BY 4.0)",
-   "portrait": false
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Stage%2C_at_the_Hugo_Award_Ceremony%2C_at_Worldcon_75_in_Helsinki_2017.jpg/1920px-Stage%2C_at_the_Hugo_Award_Ceremony%2C_at_Worldcon_75_in_Helsinki_2017.jpg",
-   "credit": "Sanna Pudas / Wikimedia Commons (CC BY 4.0)",
-   "portrait": false
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/WikiBotevgrad_-_1st_award_ceremony_01.jpg",
-   "credit": "Библиотека Ботевград / Wikimedia Commons (CC BY-SA 4.0)",
-   "portrait": false
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/WikiBotevgrad_-_1st_award_ceremony_02.jpg",
-   "credit": "Библиотека Ботевград / Wikimedia Commons (CC BY-SA 4.0)",
-   "portrait": false
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/WikiBotevgrad_-_1st_award_ceremony_03.jpg",
-   "credit": "Библиотека Ботевград / Wikimedia Commons (CC BY-SA 4.0)",
-   "portrait": false
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Ravindra_Bharathi_Main_Stage_at_Telangana_State_Formation_Day_Awards_Ceremony_%282018%29.jpg/1920px-Ravindra_Bharathi_Main_Stage_at_Telangana_State_Formation_Day_Awards_Ceremony_%282018%29.jpg",
-   "credit": "Department of Language and Culture, Government of Telangana / Wikimedia Commons (CC BY-SA 4.0)",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Award_ceremony_on_stage_with_international_jury_members_and_organizers_of_SVIIF.jpg/1920px-Award_ceremony_on_stage_with_international_jury_members_and_organizers_of_SVIIF.jpg",
+   "credit": "Salhayedor / Wikimedia Commons (CC BY 4.0)",
    "portrait": false,
    "match": 3
   },
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Ravindra_Bharathi_Main_Stage_at_Telangana_State_Formation_Day_Awards_Ceremony_%282018%29_01.jpg/1920px-Ravindra_Bharathi_Main_Stage_at_Telangana_State_Formation_Day_Awards_Ceremony_%282018%29_01.jpg",
-   "credit": "Department of Language and Culture, Government of Telangana / Wikimedia Commons (CC BY-SA 4.0)",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Prime_Minister_Tony_Blair%2C_Prime_Minister_John_Howard%2C_and_President_Alvaro_Uribe_Sit_on_Stage_During_the_Presidential_Medal_of_Freedom_Award_Ceremony_%28cropped%29.jpg/1920px-thumbnail.jpg",
+   "credit": "Series: Photographs Related to the George W. Bush / Wikimedia Commons (Public domain)",
    "portrait": false,
    "match": 3
   }
@@ -1358,11 +1309,6 @@
    "portrait": false
   },
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/TV_Studio_in_the_Junior_Learning_Village_at_CLV.JPG/1920px-TV_Studio_in_the_Junior_Learning_Village_at_CLV.JPG",
-   "credit": "Matthewdfr / Wikimedia Commons (CC BY-SA 3.0)",
-   "portrait": false
-  },
-  {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Television_studio%2C_Singapore_Media_Academy_-_20150730.jpg/1920px-Television_studio%2C_Singapore_Media_Academy_-_20150730.jpg",
    "credit": "Smuconlaw / Wikimedia Commons (CC BY-SA 4.0)",
    "portrait": false
@@ -1390,6 +1336,12 @@
   {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/UEFA_Euro_2020_-_Television_studio_02.jpg/1920px-UEFA_Euro_2020_-_Television_studio_02.jpg",
    "credit": "Leif Jørgensen / Wikimedia Commons (CC BY-SA 4.0)",
+   "portrait": false,
+   "match": 2
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Studio_Televisivo_LaC_TV.jpg/1920px-Studio_Televisivo_LaC_TV.jpg",
+   "credit": "Saverio Caracciolo / Wikimedia Commons (CC BY-SA 4.0)",
    "portrait": false,
    "match": 2
   }
@@ -1891,18 +1843,6 @@
    "match": 3
   },
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Four_Models_on_catwalk.jpg/1920px-Four_Models_on_catwalk.jpg",
-   "credit": "User:Thivierr / Wikimedia Commons (CC BY-SA 3.0)",
-   "portrait": false,
-   "match": 2
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Olympia_Fashion_Show_2010_%2848%29.jpg/1920px-Olympia_Fashion_Show_2010_%2848%29.jpg",
-   "credit": "I would appreciate being notified if you use my work / Wikimedia Commons (CC BY-SA 3.0)",
-   "portrait": false,
-   "match": 2
-  },
-  {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Catwalk_fashion_week_westergas_2010.jpg/1920px-Catwalk_fashion_week_westergas_2010.jpg",
    "credit": "Michiel / Wikimedia Commons (CC BY 2.0)",
    "portrait": false,
@@ -1915,28 +1855,22 @@
    "match": 2
   },
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Lopen_catwalk_elite_model_wedstrijd_Spijkenisse.jpg",
-   "credit": "Peter van der Sluijs / Wikimedia Commons (CC BY-SA 3.0)",
-   "portrait": true,
-   "match": 2
-  },
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Adrie_Thom_Fashion_Show.jpg/1920px-Adrie_Thom_Fashion_Show.jpg",
-   "credit": "Adriethom123 / Wikimedia Commons (CC BY-SA 4.0)",
-   "portrait": true,
-   "match": 2
-  },
-  {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/London_Fashion_Week_-_Roberta_Einer%27s_catwalk.jpg/1920px-London_Fashion_Week_-_Roberta_Einer%27s_catwalk.jpg",
    "credit": "Himiller / Wikimedia Commons (CC BY-SA 4.0)",
    "portrait": false,
    "match": 2
   },
   {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Olivia_Newton-John_Fashion_Show_Austin_Texas_1988.jpg",
-   "credit": "Larry D. Moore / Wikimedia Commons (CC BY 4.0)",
-   "portrait": false,
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Pascale_Hutton_wearing_Paul_Hardy_2_-_Heart_and_Stroke_Foundation_-_The_Heart_Truth_celebrity_fashion_show_-_Red_Dress_-_Red_Gown_-_Thursday_February_8%2C_2012_-_Creative_Commons.jpg",
+   "credit": "Jason Hargrove / Wikimedia Commons (CC BY 2.0)",
+   "portrait": true,
    "match": 2
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Fashion_Theatre_.jpg/1920px-Fashion_Theatre_.jpg",
+   "credit": "Alessandraleonard / Wikimedia Commons (CC BY-SA 4.0)",
+   "portrait": false,
+   "match": 1
   }
  ]
 }
